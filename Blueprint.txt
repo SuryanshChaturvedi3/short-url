@@ -1,0 +1,10 @@
+Flow samajh lo 👇
+
+User POST /url karega ek original URL ke sath →
+Controller uske liye ek shortId generate karke DB me save karega.
+
+Jab user GET /:shortId pe jayega →
+DB se URL niklega aur us original site pe redirect ho jaayega.
+
+Jab user GET /url/analytics/:shortId karega →
+Kitni baar click hua aur kab hua uska analytics mil jaayega.
